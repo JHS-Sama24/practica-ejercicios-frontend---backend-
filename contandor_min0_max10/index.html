@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contandor de min 0 a máx 10</title>
+    
+</head>
+<body>
+    <h1>Contador de min 0 a máx 10</h1>
+    
+    <div>
+        <button id="decrement">-</button>
+        <span id="counter">0</span>
+        <button id="increment">+</button>
+    </div>
+    <script>
+    document.getElementById('decrement').addEventListener('click', function() {
+        let counter = document.getElementById('counter');
+        let value = parseInt(counter.textContent);
+        if (value > 0) {
+            counter.textContent = value - 1;
+        }
+    });
+    document.getElementById('increment').addEventListener('click', function() {
+        let counter = document.getElementById('counter');
+        let value = parseInt(counter.textContent);
+        if (value < 10) {
+            counter.textContent = value + 1;
+        }
+    });
+
+    </script>
+</body>
+</html>
